@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Snake Pro Max</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{
+      background:#111;
+      color:white;
+      text-align:center;
+      font-family:Arial;
+      margin:0;
+      padding:0;
+    }
+    canvas{
+      background:black;
+      border:3px solid lime;
+      border-radius:10px;
+      margin-top:10px;
+      touch-action:none;
+    }
+    button{
+      margin:5px;
+      padding:8px 15px;
+      font-size:15px;
+      border-radius:5px;
+      border:none;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>🐍 Snake Pro Max</h2>
+
+<h3>
+Score: <span id="score">0</span> |
+High: <span id="high">0</span> |
+Level: <span id="level">1</span>
+</h3>
+
+<canvas id="game" width="300" height="300"></canvas>
+<br>
+
+<button onclick="togglePause()">⏸ Pause</button>
+<button onclick="restartGame()">🔄 Restart</button>
+
+<script src="game.js"></script>
+</body>
+</html>
